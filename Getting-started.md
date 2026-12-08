@@ -9,6 +9,7 @@ There are several ways to build a prompt set. All of them are free and use the s
 | [Claude Code plugin](#claude-code) | the same in Claude Code | Claude researches the brand | your own Claude plan |
 | [ChatGPT](#chatgpt) | ChatGPT users | ChatGPT researches the brand | your own ChatGPT plan |
 | [Other agents](#other-agents) | Codex, Cursor, GitHub Copilot and more | the agent researches the brand | your own agent |
+| [Research prompt](#any-ai-assistant-research-prompt) | any ChatGPT, Gemini, Perplexity, Copilot, nothing to install | your assistant researches the brand | your own assistant, also on free plans |
 
 ## Web tool
 
@@ -50,9 +51,17 @@ Codex, Cursor, GitHub Copilot and other tools with [Agent Skills](https://agents
 npx skills add andre-alpar/brand-geo-prompt-generator
 ```
 
-## Any other AI assistant
+## Any AI assistant: research prompt
 
-Gemini, Perplexity, Copilot and others cannot install the skill. Once the article on Search Engine Journal is live, you can give it to your assistant, ask it to research your brand along the framework, and paste the research into the web tool. You can also adapt the framework your own way.
+No skill support, a free plan, or just no wish to install anything? The [research prompt](https://github.com/andre-alpar/brand-geo-prompt-generator/blob/main/prompts/research-prompt.md) works in ChatGPT on any plan, Gemini, Perplexity, Copilot and any other assistant.
+
+1. Copy the prompt and fill in your brand. Market, category and competitors are optional.
+2. Paste it into your assistant, with web search switched on if it has it.
+3. The assistant researches the brand and ends its answer with a JSON block.
+4. In the [web tool](https://andrealpar.com/brand-geo-prompt-generator/) click **Paste research**, paste the answer (the whole answer works) and click **Import research**.
+5. Check the lists, choose a weighting and click **Build prompt set**.
+
+Once the article on Search Engine Journal is live, you can also give it to your assistant and adapt the framework your own way.
 
 ## What the skill does
 

@@ -13,6 +13,7 @@ AI assistants answer questions about brands long before anyone visits a website.
 | understand the problem and the idea | [What, why, how](https://github.com/andre-alpar/brand-geo-prompt-generator/wiki/Branded-Prompt-Generator-for-Generative-Engine-Optimization-(GEO)-purposes) |
 | build a prompt set right now, in your browser | [Web tool](https://andrealpar.com/brand-geo-prompt-generator/) |
 | let Claude, ChatGPT or another assistant research your brand | [[Getting started|Getting-started]] |
+| use any assistant, nothing to install | [Research prompt](https://github.com/andre-alpar/brand-geo-prompt-generator/blob/main/prompts/research-prompt.md) |
 | understand the seven dimensions | [[The framework|The-framework]] |
 | choose a weighting and a set size | [[Weighting and set size|Weighting-and-set-size]] |
 | know what to do with the 200 prompts | [[Working with the prompt set|Working-with-the-prompt-set]] |

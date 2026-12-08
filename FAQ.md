@@ -43,13 +43,13 @@ Those are the conquer side of GEO, where the question is whether the brand shows
 Any. The set is a CSV. Run it in ChatGPT, Gemini, Perplexity, Claude, Google's AI answers or a prompt tracking tool.
 
 **Which assistants can run the skill?**
-Claude (claude.ai, Claude Desktop, Claude Code), ChatGPT with Skills, and agents with Agent Skills support such as Codex, Cursor or GitHub Copilot. See [[Getting started|Getting-started]].
+Claude (claude.ai, Claude Desktop, Claude Code), ChatGPT with Skills, and agents with Agent Skills support such as Codex, Cursor or GitHub Copilot. Every other assistant, including ChatGPT on a free plan, Gemini and Perplexity, can use the [research prompt](https://github.com/andre-alpar/brand-geo-prompt-generator/blob/main/prompts/research-prompt.md) and hand its result to the web tool. See [[Getting started|Getting-started]].
 
 **Does the skill need web search?**
 No, but the research gets better with it. Without web search, the assistant uses its own knowledge and marks the proposals as unverified.
 
 **Is it in the ChatGPT plugin directory?**
-Not yet. OpenAI is not accepting skills-only plugins at the moment. Until then, upload the zip at [chatgpt.com/skills](https://chatgpt.com/skills).
+Not yet. OpenAI is not accepting skills-only plugins at the moment. Until then, upload the zip at [chatgpt.com/skills](https://chatgpt.com/skills), or use the [research prompt](https://github.com/andre-alpar/brand-geo-prompt-generator/blob/main/prompts/research-prompt.md), which works in every ChatGPT.
 
 ## Framework and study
 
