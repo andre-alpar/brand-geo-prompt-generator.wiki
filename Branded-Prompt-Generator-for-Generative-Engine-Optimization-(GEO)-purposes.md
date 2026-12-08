@@ -11,15 +11,15 @@ More and more buyers ask an AI system before they buy. They don't type "running 
 
 So brands want to know what these systems say about them. The obvious way to find out is to ask. And that is exactly where it goes wrong: almost everybody asks the same few questions.
 
-I looked at this in a pilot study. I collected 802 branded prompts (prompts that name a brand) that were published as examples or recommendations in 115 articles about AI visibility, prompt tracking and reputation management, between January 2024 and December 2026. Then I coded every single one of them. The 730 that ask as a customer would are extremely one-sided:
+I looked at this in a pilot study of branded prompts (prompts that name a brand) that were published as examples or recommendations in articles about AI visibility, prompt tracking and reputation management. Most of them ask the same kind of question:
 
-* 70 % name only the brand itself. No competitor, no retailer.
-* 77 % are open questions. No positive or negative steering, no built-in assumption.
-* 53 % ask for a judgement ("Is X good?").
-* 69 % are about the brand as a whole, not about a product line or a model.
-* 67 % sit in the consideration phase, before the purchase.
+* about the brand itself, with no competitor and no retailer,
+* open, without positive or negative steering and without a built-in assumption,
+* asking for a judgement ("Is X good?"),
+* about the brand as a whole, not about a product line or a model,
+* before the purchase, in the consideration phase.
 
-If you map these prompts onto the 96 core combinations of the framework (more on that below), they cover 34 of them. Almost two thirds of the field are never asked.
+If you map these prompts onto the 96 core combinations of the framework (more on that below), they use only about a third of them. Most of the field is never asked. The full study will be in my article on Search Engine Journal.
 
 ## Why is that a problem?
 
@@ -88,7 +88,7 @@ There are several ways, and all of them are free.
 3. **The Claude Code plugin.** Same skill, for people who work in Claude Code.
 4. **ChatGPT and other agents.** The same skill also runs in ChatGPT with Skills and in agents like Codex, Cursor or GitHub Copilot. Where scripts cannot run, the assistant hands its research to the web tool, which builds the same set.
 
-How to install each of them: [[Getting started|Getting-started]]. The full study will be in my article on Search Engine Journal.
+How to install each of them: [[Getting started|Getting-started]].
 
 ## What happens after the prompt set?
 
