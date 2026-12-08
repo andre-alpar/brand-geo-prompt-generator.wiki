@@ -1,0 +1,1 @@
+Branded GEO Prompt Framework by [Andre Alpar](https://andrealpar.com) · Code under [MIT](https://github.com/andre-alpar/brand-geo-prompt-generator/blob/main/LICENSE) · Framework and texts under [CC BY 4.0](https://github.com/andre-alpar/brand-geo-prompt-generator/blob/main/LICENSE-CC-BY-4.0.md)

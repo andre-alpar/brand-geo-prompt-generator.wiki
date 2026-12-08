@@ -81,13 +81,14 @@ One thing to keep in mind: the premise prompts (about 15 % of the set) contain a
 
 ## How to use it
 
-There are three ways, and all of them are free.
+There are several ways, and all of them are free.
 
 1. **The web tool.** Open it in your browser, enter your brand, competitors, retailers, occasions and personas, choose a weighting and download the CSV. Nothing is sent anywhere, everything runs in your browser. The only catch: you have to know (or research) the inputs yourself. Built-in research exists only for the two examples, Nike and Purina.
 2. **The Claude skill** for claude.ai and Claude Desktop. Claude researches your brand: competitors, retailers, occasions, personas, product lines, models and misconceptions that circulate about it. Then it builds the set with the same engine and gives you a link that opens the research in the web tool, where you can adjust everything without running Claude again. It runs on your own Claude plan.
 3. **The Claude Code plugin.** Same skill, for people who work in Claude Code.
+4. **ChatGPT and other agents.** The same skill also runs in ChatGPT with Skills and in agents like Codex, Cursor or GitHub Copilot. Where scripts cannot run, the assistant hands its research to the web tool, which builds the same set.
 
-Installation instructions are in the [README](https://github.com/andre-alpar/brand-geo-prompt-generator#readme). The full study will be in my article on Search Engine Journal.
+How to install each of them: [[Getting started|Getting-started]]. The full study will be in my article on Search Engine Journal.
 
 ## What happens after the prompt set?
 
@@ -100,10 +101,8 @@ The prompt set is step 1 of six:
 5. Measures: content, PR, product data, retailer listings
 6. Implementation
 
-The tool does step 1. Steps 2 to 6 are where the actual work is, and that part no tool will do for you. But without a good step 1 you are optimizing for the five questions you happened to think of.
+The tool does step 1. Steps 2 to 6 are where the actual work is, and that part no tool will do for you. But without a good step 1 you are optimizing for the five questions you happened to think of. A practical guide to steps 2 to 6: [[Working with the prompt set|Working-with-the-prompt-set]].
 
 ## What it does not do (yet)
 
 The templates are in English and deliberately plain. Some of them fit durable products (shoes, cars, software) better than food or services; the skill offers to rephrase prompts naturally without changing their path, and to translate them into the language your buyers actually use. If you have better templates, a translation or an idea, issues and pull requests are very welcome.
-
-*Branded GEO Prompt Framework by Andre Alpar. Code under MIT, framework, texts and study coding under CC BY 4.0.*
