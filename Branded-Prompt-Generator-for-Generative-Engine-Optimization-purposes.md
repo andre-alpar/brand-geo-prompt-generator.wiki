@@ -1,0 +1,1 @@
+This is an free online tool accompanying a concept shown in an article on https://www.searchenginejournal.com Will 
