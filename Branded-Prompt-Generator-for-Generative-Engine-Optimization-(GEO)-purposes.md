@@ -11,15 +11,15 @@ More and more buyers ask an AI system before they buy. They don't type "running 
 
 So brands want to know what these systems say about them. The obvious way to find out is to ask. And that is exactly where it goes wrong: almost everybody asks the same few questions.
 
-I looked at this in a pilot study. I collected 622 branded prompts (prompts that name a brand) that were published as examples or recommendations in 77 articles about AI visibility and prompt tracking, between January 2024 and December 2026. Then I coded every single one of them. The result is extremely one-sided:
+I looked at this in a pilot study. I collected 802 branded prompts (prompts that name a brand) that were published as examples or recommendations in 115 articles about AI visibility, prompt tracking and reputation management, between January 2024 and December 2026. Then I coded every single one of them. The 730 that ask as a customer would are extremely one-sided:
 
-* 69 % name only the brand itself. No competitor, no retailer.
-* 79 % are open questions. No positive or negative steering, no built-in assumption.
-* 54 % ask for a judgement ("Is X good?").
-* 71 % are about the brand as a whole, not about a product line or a model.
+* 70 % name only the brand itself. No competitor, no retailer.
+* 77 % are open questions. No positive or negative steering, no built-in assumption.
+* 53 % ask for a judgement ("Is X good?").
+* 69 % are about the brand as a whole, not about a product line or a model.
 * 67 % sit in the consideration phase, before the purchase.
 
-If you map these prompts onto the 96 core combinations of the framework (more on that below), they cover 31 of them. Two thirds of the field are never asked.
+If you map these prompts onto the 96 core combinations of the framework (more on that below), they cover 34 of them. Almost two thirds of the field are never asked.
 
 ## Why is that a problem?
 
@@ -61,7 +61,7 @@ Four context filters:
 The three core dimensions span 4 × 4 × 6 = 96 core cells. The generator builds a prompt set that covers this space on purpose:
 
 * **About 200 prompts.** That is every meaningful core cell about twice. Going to 300 buys you only 2 to 4 percentage points of precision per value. Imho it is smarter to run the same 200 prompts several times, and in several AI systems, than to run more prompts once.
-* **Weighted, not flat.** In the default "best practice" mode, one dominant value per row gets 55 % and the others 15 % each. For the subject, judgement gets 50 % and the others 10 % each. The study shows what people ask most, so that stays the focus. But nothing drops to zero.
+* **Weighted, not flat.** In the default "simplified weighted model", one dominant value per row gets 55 % and the others 15 % each. For the subject, judgement gets 50 % and the others 10 % each. The study shows what people ask most, so that stays the focus. But nothing drops to zero.
 * **Every prompt keeps its path.** The CSV has a column for each dimension. When the answers come back, you can group them: all negative prompts, all retailer prompts, all prompts from existing customers.
 * **Real context.** About a quarter of the prompts get an occasion, about a fifth a persona. That is how people actually phrase their questions.
 * **Sensible exclusions.** If your partners are retailers, "partner × attribute → benefit" drops out, because a retailer does not change the product. That's why the tool shows 92 / 92 instead of 96.
@@ -87,7 +87,7 @@ There are three ways, and all of them are free.
 2. **The Claude skill** for claude.ai and Claude Desktop. Claude researches your brand: competitors, retailers, occasions, personas, product lines, models and misconceptions that circulate about it. Then it builds the set with the same engine and gives you a link that opens the research in the web tool, where you can adjust everything without running Claude again. It runs on your own Claude plan.
 3. **The Claude Code plugin.** Same skill, for people who work in Claude Code.
 
-Installation instructions are in the [README](https://github.com/andre-alpar/brand-geo-prompt-generator#readme). The study data is in the repository as well: all 622 prompts, coded on all seven dimensions, with source and date.
+Installation instructions are in the [README](https://github.com/andre-alpar/brand-geo-prompt-generator#readme). The full study will be in my article on Search Engine Journal.
 
 ## What happens after the prompt set?
 
