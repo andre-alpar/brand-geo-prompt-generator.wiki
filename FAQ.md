@@ -43,7 +43,7 @@ Those are the conquer side of GEO, where the question is whether the brand shows
 Any. The set is a CSV. Run it in ChatGPT, Gemini, Perplexity, Claude or Google's AI answers on three days in a row, then work with the result.
 
 **Should I put the set into a prompt tracking tool?**
-The set is not made for months of monitoring. Most prompts name your brand, so it shows up in nearly every answer and a mention rate tells you little. Counting is only worth it for the competitor prompts, where your brand is not in the question. Run the set on three days in a row, so that a single odd answer does not carry too much weight, then work with what the answers say. See [[Working with the prompt set|Working-with-the-prompt-set]].
+The set is not made for months of monitoring. Most prompts name your brand, so it shows up in nearly every answer and a mention rate tells you little. Counting is only worth it for the competitor prompts, where your brand is not in the question. Run it on three consecutive days instead. An unusual answer then weighs less, and you can start working with what you see. See [[Working with the prompt set|Working-with-the-prompt-set]].
 
 **Which assistants can run the skill?**
 Claude (claude.ai, Claude Desktop, Claude Code), ChatGPT with Skills, and agents with Agent Skills support such as Codex, Cursor or GitHub Copilot. Every other assistant, including ChatGPT on a free plan, Gemini and Perplexity, can use the [research prompt](https://github.com/andre-alpar/brand-geo-prompt-generator/blob/main/prompts/research-prompt.md) and hand its result to the web tool. See [[Getting started|Getting-started]].
