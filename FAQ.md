@@ -54,7 +54,7 @@ Not yet. OpenAI is not accepting skills-only plugins at the moment. Until then, 
 ## Framework and study
 
 **Where can I read about the study?**
-In the article on Search Engine Journal, which is coming soon. The link follows in the [README](https://github.com/andre-alpar/brand-geo-prompt-generator) and here.
+In the article on Search Engine Journal, which is coming soon. The link follows in the [README](https://github.com/andre-alpar/brand-geo-prompt-generator) and here. The 115 articles the study is based on are listed under [[Study sources|Study-sources]].
 
 **Can I use the framework in my own work, tools or client projects?**
 Yes. The framework and the texts are under [CC BY 4.0](https://github.com/andre-alpar/brand-geo-prompt-generator/blob/main/LICENSE-CC-BY-4.0.md), the code under [MIT](https://github.com/andre-alpar/brand-geo-prompt-generator/blob/main/LICENSE). Please credit: **Branded GEO Prompt Framework by Andre Alpar** ([andrealpar.com](https://andrealpar.com)).

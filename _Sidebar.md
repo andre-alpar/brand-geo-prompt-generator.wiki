@@ -4,6 +4,7 @@
 * [What, why, how](https://github.com/andre-alpar/brand-geo-prompt-generator/wiki/Branded-Prompt-Generator-for-Generative-Engine-Optimization-(GEO)-purposes)
 * [[The framework|The-framework]]
 * [[Weighting and set size|Weighting-and-set-size]]
+* [[Study sources|Study-sources]]
 
 **Use**
 * [[Getting started|Getting-started]]
