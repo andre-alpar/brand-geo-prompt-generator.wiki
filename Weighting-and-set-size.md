@@ -39,7 +39,7 @@ It is called simplified on purpose. It is one sensible starting point, not a pro
 
 * 200 prompts cover every meaningful core cell about twice. The generator makes sure every cell gets at least one prompt.
 * 300 instead of 200 buys only 2 to 4 percentage points of precision per value.
-* AI answers vary from run to run. Running the same 200 prompts repeatedly and in several AI systems tells you more than a bigger set run once.
+* AI answers vary from run to run. Running the same 200 prompts on three days in a row and in several AI systems tells you more than a bigger set run once.
 * Go to 300 or more only if you want to split results, for example by product line, market or target attribute, and still have enough prompts per group.
 
 ## Same balance, different prompts

@@ -28,9 +28,9 @@ Keep the path columns whatever you do with the text. They are what makes the ans
 ## Step 2: collect the answers
 
 * **Choose the AI systems that matter to your buyers,** for example ChatGPT, Gemini, Perplexity, Claude or Google's AI answers.
-* **Run every prompt more than once.** AI answers vary from run to run. One answer is an anecdote. Several answers show a pattern.
+* **Run every prompt on three days in a row, then work with the result.** AI answers vary from run to run. One answer is an anecdote. Three days show a pattern.
 * **Start each prompt in a fresh chat** and keep memory and personalization out of it, so earlier conversations do not color the answer.
-* **Use a prompt tracking tool for regular runs.** Import the Prompt column and keep the path columns next to it in your analysis.
+* **No months of monitoring in a prompt tracking tool.** Most prompts name your brand, so it shows up in nearly every answer and a mention rate tells you little. Counting is only worth it for the competitor prompts, where your brand is not in the question. What counts is what the AI says, and you judge that in step 3.
 
 ## Step 3: target vs. actual
 

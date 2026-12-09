@@ -29,7 +29,7 @@ When your partners are retailers, partner × attribute → benefit drops out. A 
 Yes. The generator leaves out the competitor, both-brand or partner prompts and tells you so. Occasions, personas, product lines, variants and misconceptions are optional as well.
 
 **Why 200 prompts and not 500?**
-200 cover every meaningful core cell about twice. More prompts add little precision. Repeating the same 200 prompts across runs and AI systems adds more. Details: [[Weighting and set size|Weighting-and-set-size]].
+200 cover every meaningful core cell about twice. More prompts add little precision. Running the same 200 prompts on three days in a row and in several AI systems adds more. Details: [[Weighting and set size|Weighting-and-set-size]].
 
 **Will I get the same set next time?**
 Yes, with the same input. That keeps results comparable over time. **Shuffle** in the web tool or `--seed` in the skill gives you a different set with the same balance.
@@ -40,7 +40,10 @@ Those are the conquer side of GEO, where the question is whether the brand shows
 ## Tools and installation
 
 **Which AI systems can I test with the set?**
-Any. The set is a CSV. Run it in ChatGPT, Gemini, Perplexity, Claude, Google's AI answers or a prompt tracking tool.
+Any. The set is a CSV. Run it in ChatGPT, Gemini, Perplexity, Claude or Google's AI answers on three days in a row, then work with the result.
+
+**Should I put the set into a prompt tracking tool?**
+The set is not made for months of monitoring. Most prompts name your brand, so it shows up in nearly every answer and a mention rate tells you little. Counting is only worth it for the competitor prompts, where your brand is not in the question. Run the set on three days in a row, so that a single odd answer does not carry too much weight, then work with what the answers say. See [[Working with the prompt set|Working-with-the-prompt-set]].
 
 **Which assistants can run the skill?**
 Claude (claude.ai, Claude Desktop, Claude Code), ChatGPT with Skills, and agents with Agent Skills support such as Codex, Cursor or GitHub Copilot. Every other assistant, including ChatGPT on a free plan, Gemini and Perplexity, can use the [research prompt](https://github.com/andre-alpar/brand-geo-prompt-generator/blob/main/prompts/research-prompt.md) and hand its result to the web tool. See [[Getting started|Getting-started]].

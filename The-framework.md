@@ -6,7 +6,7 @@ The **Branded GEO Prompt Framework** describes every branded prompt as one path 
 
 Most GEO work looks at generic prompts like "Which running shoes should I buy?". There the question is whether a brand shows up at all. That is the **conquer** side.
 
-Branded prompts name the brand: "Is Nike worth it?", "Nike or Adidas?". The brand is nearly always mentioned in the answer, so a mention rate tells you nothing. What counts is **what** the AI says: correct facts, the intended positioning, fair comparisons, no repeated myths. That is the **defend** side. It comes first, because it decides how people who already know your brand get advised.
+Branded prompts name the brand: "Is Nike worth it?", "Nike or Adidas?". The brand is nearly always mentioned in the answer, so a mention rate tells you little. Only the competitor prompts, where your own brand is not in the question, are worth counting. What counts is **what** the AI says: correct facts, the intended positioning, fair comparisons, no repeated myths. That is the **defend** side. It comes first, because it decides how people who already know your brand get advised.
 
 ## The seven rows
 

@@ -2,7 +2,7 @@
 
 *By [Andre Alpar](https://andrealpar.com)*
 
-AI assistants answer questions about brands long before anyone visits a website. This project helps you find out what they say about yours. It builds a systematic set of about 200 **branded prompts** (prompts that name a brand) that you run in ChatGPT, Gemini, Perplexity, Claude or a prompt tracking tool. Every prompt knows which kind of question it is, so the answers can be compared and grouped afterwards.
+AI assistants answer questions about brands long before anyone visits a website. This project helps you find out what they say about yours. It builds a systematic set of about 200 **branded prompts** (prompts that name a brand) that you run in ChatGPT, Gemini, Perplexity or Claude on three days in a row. Every prompt knows which kind of question it is, so the answers can be compared and grouped afterwards.
 
 > The framework and the study behind it will be published in an article on Search Engine Journal. The link follows here as soon as it is live.
 

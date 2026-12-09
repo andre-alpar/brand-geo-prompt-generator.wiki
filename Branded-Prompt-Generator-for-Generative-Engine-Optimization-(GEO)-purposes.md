@@ -60,7 +60,7 @@ Four context filters:
 
 The three core dimensions span 4 × 4 × 6 = 96 core cells. The generator builds a prompt set that covers this space on purpose:
 
-* **About 200 prompts.** That is every meaningful core cell about twice. Going to 300 buys you only 2 to 4 percentage points of precision per value. Imho it is smarter to run the same 200 prompts several times, and in several AI systems, than to run more prompts once.
+* **About 200 prompts.** That is every meaningful core cell about twice. Going to 300 buys you only 2 to 4 percentage points of precision per value. Imho it is smarter to run the same 200 prompts on three days in a row, and in several AI systems, than to run more prompts once.
 * **Weighted, not flat.** In the default "simplified weighted model", one dominant value per row gets 55 % and the others 15 % each. For the subject, judgement gets 50 % and the others 10 % each. The study shows what people ask most, so that stays the focus. But nothing drops to zero.
 * **Every prompt keeps its path.** The CSV has a column for each dimension. When the answers come back, you can group them: all negative prompts, all retailer prompts, all prompts from existing customers.
 * **Real context.** About a quarter of the prompts get an occasion, about a fifth a persona. That is how people actually phrase their questions.
@@ -95,7 +95,7 @@ How to install each of them: [[Getting started|Getting-started]].
 The prompt set is step 1 of six:
 
 1. Prompt set
-2. Answers: run the prompts in the AI systems that matter to you, repeatedly, by hand or with a prompt tracking tool
+2. Answers: run the prompts in the AI systems that matter to you on three days in a row, then work with the result. No months of monitoring in a prompt tracking tool: most prompts name your brand, so a mention rate tells you little
 3. Target vs. actual: compare the answers with what should be said about your brand
 4. Causes: find out which sources the AI systems draw on
 5. Measures: content, PR, product data, retailer listings
